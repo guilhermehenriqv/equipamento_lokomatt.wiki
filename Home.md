@@ -1,0 +1,2 @@
+Welcome to the equipamento_lokomatt wiki!
+Como objetivo do projeto Lokomat, um paciente imobilizado por danos no sistema nervoso deve ficar sobre a esteira de modo que o equipamento faça-o em uma esteira. As respostas do corpo à repetição dos movimentos controlados pelo robô são interpretadas pela equipe médica e terapêutica que supervisãoa o paciente. Ao longo de várias sessões, o movimento reproduzido é semelhante à marcha natural e áreas do cérebro associado aos processos fisiológicos do caminho são estimuladas. Assim, o aparelho ensina novamente o corpo a marchar.
